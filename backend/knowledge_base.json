@@ -1,0 +1,191 @@
+{
+  "version": "1.0.0",
+  "last_updated": "2026-12-03",
+  "sources_policy": "All educational summaries and reference links are curated from publicly available guidance by the World Health Organization (WHO), UK National Health Service (NHS), and US Centers for Disease Control and Prevention (CDC).",
+  "articles": [
+    {
+      "id": "dehydration-basics",
+      "title": "Understanding Dehydration: Causes, Signs, and Safe Hydration",
+      "category": "General Healthcare",
+      "summary": "Dehydration happens when your body loses more fluids than you take in, making it harder to carry out normal functions like regulating temperature and transporting nutrients.",
+      "read_time_minutes": 4,
+      "keywords": ["dehydration", "water", "fluids", "thirst", "electrolytes", "dry mouth", "dark urine"],
+      "key_points": [
+        "Common causes include inadequate fluid intake, sweating in hot weather or during exercise, fever, vomiting, and diarrhea.",
+        "Early signs often include feeling thirsty, dark-colored or strong-smelling urine, urinating less often, dry mouth, fatigue, and mild dizziness.",
+        "Mild dehydration is typically managed by sipping water regularly or using oral rehydration solutions (ORS) when fluids and salts are lost through illness.",
+        "Water-rich foods such as fruits, soups, and vegetables also contribute to daily hydration."
+      ],
+      "when_to_seek_care": "Seek urgent medical care if someone shows signs of severe dehydration such as confusion, extreme drowsiness, inability to keep fluids down, rapid heartbeat, fainting, or very little to no urination—especially in infants, young children, and older adults.",
+      "sources": [
+        { "organization": "NHS", "title": "Dehydration", "url": "https://www.nhs.uk/conditions/dehydration/" },
+        { "organization": "CDC", "title": "About Water and Healthier Drinks", "url": "https://www.cdc.gov/healthy-weight-growth/water-healthy-drinks/index.html" }
+      ]
+    },
+    {
+      "id": "sleep-hygiene-guide",
+      "title": "Sleep Hygiene: Evidence-Based Habits for Restorative Sleep",
+      "category": "Sleep Hygiene",
+      "summary": "Consistent sleep habits and a calming bedroom environment support physical recovery, cognitive focus, immune health, and emotional balance.",
+      "read_time_minutes": 5,
+      "keywords": ["sleep", "insomnia", "rest", "circadian", "caffeine", "bedtime", "tired", "fatigue"],
+      "key_points": [
+        "Keep a consistent wake-up and bedtime schedule every day, including weekends, to anchor your circadian rhythm.",
+        "Create a sleep-friendly space that is dark, quiet, comfortable, and cool.",
+        "Limit bright screens (phones, laptops, TVs) 30 to 60 minutes before bed and establish a relaxing wind-down routine.",
+        "Avoid large meals, caffeine, and alcohol close to bedtime, as they can fragment sleep quality.",
+        "Regular daytime physical activity helps promote deeper nighttime sleep, though vigorous workouts right before bed may be stimulating for some people."
+      ],
+      "when_to_seek_care": "Consult a healthcare professional if sleep problems persist for several weeks, cause significant daytime impairment, or are accompanied by loud snoring, gasping during sleep, or persistent low mood.",
+      "sources": [
+        { "organization": "CDC", "title": "About Sleep", "url": "https://www.cdc.gov/sleep/about/index.html" },
+        { "organization": "NHS", "title": "How to fall asleep faster and sleep better", "url": "https://www.nhs.uk/every-mind-matters/mental-wellbeing-tips/how-to-fall-asleep-faster-and-sleep-better/" }
+      ]
+    },
+    {
+      "id": "cold-vs-flu",
+      "title": "Common Cold vs. Influenza (Flu): Key Differences",
+      "category": "Common Symptoms",
+      "summary": "Both colds and influenza are contagious viral respiratory illnesses, but flu symptoms usually come on more suddenly and intensely than a common cold.",
+      "read_time_minutes": 4,
+      "keywords": ["cold", "flu", "influenza", "fever", "cough", "sore throat", "runny nose", "body aches", "chills"],
+      "key_points": [
+        "Common cold symptoms tend to develop gradually and are generally milder, commonly involving a runny or stuffy nose, sneezing, and a scratchy or sore throat.",
+        "Influenza (flu) often starts abruptly with fever or chills, noticeable body or muscle aches, fatigue, headache, and a dry cough.",
+        "Because both are caused by viruses, antibiotics do not treat colds or uncomplicated flu.",
+        "Supportive self-care includes rest, staying hydrated, and consulting a pharmacist or clinician if you are unsure about symptom relief."
+      ],
+      "when_to_seek_care": "Seek prompt medical attention for difficulty breathing, chest pain, persistent dizziness, confusion, severe weakness, or symptoms that worsen after initially improving—particularly in older adults, pregnant individuals, young children, or people with chronic health conditions.",
+      "sources": [
+        { "organization": "CDC", "title": "Cold Versus Flu", "url": "https://www.cdc.gov/flu/about/coldflu.html" },
+        { "organization": "NHS", "title": "Flu", "url": "https://www.nhs.uk/conditions/flu/" }
+      ]
+    },
+    {
+      "id": "balanced-nutrition-foundations",
+      "title": "Balanced Nutrition and Healthy Eating Principles",
+      "category": "Nutrition",
+      "summary": "A balanced eating pattern supplies essential energy, vitamins, minerals, fiber, and protein to support everyday health without restrictive dieting.",
+      "read_time_minutes": 5,
+      "keywords": ["nutrition", "diet", "food", "fruits", "vegetables", "fiber", "hydration", "healthy eating"],
+      "key_points": [
+        "Include a variety of vegetables, fruits, whole grains, legumes, nuts, and diverse protein sources across your daily meals.",
+        "WHO guidance encourages limiting free sugars, excess sodium (salt), and saturated or industrially produced trans fats.",
+        "Choose water as your primary beverage and favor whole, minimally processed foods when accessible.",
+        "Healthy nutrition focuses on sustainable nourishment and variety rather than rigid rules or extreme restriction."
+      ],
+      "when_to_seek_care": "Speak with a healthcare provider or registered dietitian if you experience unexplained weight changes, persistent digestive symptoms, food intolerances, or specific nutritional concerns.",
+      "sources": [
+        { "organization": "WHO", "title": "Healthy diet", "url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet" },
+        { "organization": "NHS", "title": "Eating a balanced diet", "url": "https://www.nhs.uk/live-well/eat-well/how-to-eat-a-balanced-diet/eating-a-balanced-diet/" }
+      ]
+    },
+    {
+      "id": "mental-wellbeing-stress",
+      "title": "Mental Well-being and Everyday Stress Management",
+      "category": "Mental Well-being",
+      "summary": "Mental well-being affects how we think, feel, cope with stress, and connect with others; everyday habits and timely support both play vital roles.",
+      "read_time_minutes": 5,
+      "keywords": ["stress", "anxiety", "mental health", "mood", "mindfulness", "burnout", "wellbeing", "overwhelmed"],
+      "key_points": [
+        "Regular physical movement, adequate sleep, and staying socially connected help build resilience against everyday stress.",
+        "Short breathing exercises, structured breaks, and limiting constant news or screen overload can reduce acute overwhelm.",
+        "Talking openly with trusted friends, family, counselors, or healthcare professionals is a healthy step when stress feels heavy.",
+        "Persistent sadness, panic, or loss of interest in daily activities are valid health concerns deserving compassionate professional support."
+      ],
+      "when_to_seek_care": "If feelings of distress last more than two weeks or interfere with daily life, reach out to a doctor or mental health professional. If you or someone you know is in crisis or having thoughts of self-harm, contact local emergency services or a crisis helpline immediately.",
+      "sources": [
+        { "organization": "WHO", "title": "Mental health", "url": "https://www.who.int/news-room/fact-sheets/detail/mental-health-strengthening-our-response" },
+        { "organization": "NHS", "title": "Every Mind Matters - Stress", "url": "https://www.nhs.uk/every-mind-matters/mental-health-issues/stress/" }
+      ]
+    },
+    {
+      "id": "preventive-healthcare-checkups",
+      "title": "Preventive Healthcare: Screenings, Immunizations, and Proactive Habits",
+      "category": "Preventive Healthcare",
+      "summary": "Preventive healthcare focuses on staying ahead of illness through routine checkups, recommended vaccinations, and healthy daily routines.",
+      "read_time_minutes": 4,
+      "keywords": ["preventive", "prevention", "vaccination", "screening", "checkup", "blood pressure", "wellness"],
+      "key_points": [
+        "Routine health checkups help monitor blood pressure, cholesterol, blood sugar, and age-appropriate preventive screenings.",
+        "Keeping recommended immunizations up to date protects both individuals and vulnerable people in the community.",
+        "WHO recommends regular moderate physical activity across the week alongside avoiding tobacco and limiting alcohol.",
+        "Tracking personal patterns such as sleep, energy, and mood helps you share clearer context during medical visits."
+      ],
+      "when_to_seek_care": "Ask a primary care clinician which routine checkups, dental visits, vision checks, and screenings fit your age and personal health history.",
+      "sources": [
+        { "organization": "WHO", "title": "Physical activity", "url": "https://www.who.int/news-room/fact-sheets/detail/physical-activity" },
+        { "organization": "CDC", "title": "Preventive Care", "url": "https://www.cdc.gov/chronic-disease/prevention/index.html" }
+      ]
+    },
+    {
+      "id": "headaches-overview",
+      "title": "Headaches: Common Triggers and When to Seek Medical Evaluation",
+      "category": "Common Symptoms",
+      "summary": "Most headaches are temporary and linked to everyday triggers such as tension, dehydration, poor sleep, or eyestrain, though certain warning signs require urgent care.",
+      "read_time_minutes": 4,
+      "keywords": ["headache", "hedache", "migraine", "tension", "head pain", "eyestrain", "dehydration"],
+      "key_points": [
+        "Common everyday triggers include dehydration, missed meals, lack of sleep, stress, muscle tension in the neck/shoulders, and prolonged screen use.",
+        "Resting in a calm room, drinking water, and addressing posture or screen breaks often support comfort for mild tension-type headaches.",
+        "Keeping a simple log of when headaches start, how long they last, and what accompanies them helps clinicians evaluate recurring patterns."
+      ],
+      "when_to_seek_care": "Seek emergency medical care for a sudden, extremely severe 'thunderclap' headache, or a headache paired with fever and stiff neck, confusion, vision loss, weakness/numbness, difficulty speaking, seizures, or recent head injury.",
+      "sources": [
+        { "organization": "NHS", "title": "Headaches", "url": "https://www.nhs.uk/conditions/headaches/" },
+        { "organization": "NHS", "title": "Migraine", "url": "https://www.nhs.uk/conditions/migraine/" }
+      ]
+    },
+    {
+      "id": "hand-hygiene-infection-prevention",
+      "title": "Everyday Hygiene and Infection Prevention Habits",
+      "category": "Hygiene & Healthy Habits",
+      "summary": "Simple hygiene practices—especially thorough handwashing and respiratory etiquette—significantly reduce the spread of common respiratory and stomach infections.",
+      "read_time_minutes": 3,
+      "keywords": ["hygiene", "handwashing", "germs", "infection", "sanitizer", "cough etiquette", "habits"],
+      "key_points": [
+        "Wash hands with soap and clean running water for at least 20 seconds before eating, after using the restroom, and after coughing or sneezing.",
+        "When soap and water are unavailable, use an alcohol-based hand rub containing at least 60% alcohol.",
+        "Cover coughs and sneezes with a tissue or the inside of your elbow, and ventilate indoor spaces regularly.",
+        "Clean high-touch surfaces periodically, especially when someone in the household is unwell."
+      ],
+      "when_to_seek_care": "Consult a healthcare professional if a minor skin infection spreads, becomes increasingly painful or warm, or if fever develops.",
+      "sources": [
+        { "organization": "CDC", "title": "About Handwashing", "url": "https://www.cdc.gov/clean-hands/about/index.html" },
+        { "organization": "WHO", "title": "Hand hygiene", "url": "https://www.who.int/teams/integrated-health-services/infection-prevention-control/hand-hygiene" }
+      ]
+    }
+  ],
+  "medical_glossary": {
+    "dehydration": "A state where the body loses more water and fluids than it takes in.",
+    "dyspnea": "The medical term for shortness of breath or feeling like it is hard to breathe.",
+    "pyrexia": "The medical term for fever (an elevated body temperature).",
+    "hypertension": "Consistently elevated blood pressure in the arteries.",
+    "insomnia": "Persistent difficulty falling asleep, staying asleep, or getting restorative rest.",
+    "migraine": "A neurological headache disorder often causing throbbing head pain, sometimes with nausea or sensitivity to light and sound.",
+    "electrolytes": "Essential minerals (like sodium and potassium) that help balance fluids and support nerve and muscle function.",
+    "inflammation": "The body's natural immune response to injury, irritation, or infection."
+  },
+  "emergency_red_flags": [
+    {
+      "category": "Cardiac / Respiratory Emergency",
+      "signs": ["chest pain", "chest pressure", "chest tightness", "difficulty breathing", "shortness of breath", "cannot breathe", "trouble breathing"],
+      "guidance": "Chest pain, pressure, or sudden difficulty breathing can indicate a life-threatening emergency. Call emergency medical services immediately or go to the nearest emergency department."
+    },
+    {
+      "category": "Neurological / Stroke Signs",
+      "signs": ["face drooping", "arm weakness", "slurred speech", "sudden confusion", "sudden numbness", "thunderclap headache", "seizure", "unconscious", "fainted"],
+      "guidance": "Sudden facial drooping, limb weakness, speech difficulty, confusion, or collapse require immediate emergency medical evaluation (remember FAST)."
+    },
+    {
+      "category": "Severe Allergic Reaction (Anaphylaxis)",
+      "signs": ["throat swelling", "tongue swelling", "lips swelling", "anaphylaxis", "wheezing severe"],
+      "guidance": "Swelling of the throat, tongue, or lips or trouble swallowing/breathing can indicate anaphylaxis. Seek emergency care immediately."
+    },
+    {
+      "category": "Mental Health Crisis",
+      "signs": ["suicidal", "suicide", "kill myself", "end my life", "self harm", "hurt myself", "want to die"],
+      "guidance": "If you are in distress or thinking about harming yourself, please seek immediate help from local emergency services, a trusted person nearby, or a crisis helpline (such as 988 in the US/Canada, 111/999 in the UK, Tele-MANAS 14416 in India, or local emergency numbers)."
+    }
+  ]
+}
